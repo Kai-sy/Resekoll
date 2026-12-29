@@ -1,10 +1,4 @@
-// searchCity : tar imåt 
-//
-//
-//
-//
-//
-//
+
 
 
 // hämtar stadens koordinater
