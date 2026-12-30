@@ -1,0 +1,21 @@
+#weekly-weather {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.weather-card {
+    background-color: #eaf3fc;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 120px;
+    text-align: center;
+}
+
+.weather-card h3 {
+    color: #123456;
+}
+
+.weather-card p {
+    margin: 10px 0;
+}
