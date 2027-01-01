@@ -1,45 +1,114 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../static/reskoll.css">
+
+    <link rel="stylesheet" href="../static/styl.css">
+
+    <script src="../static/flygg.js" defer></script>
+    <script src="../static/reskol.js" defer></script>
+
     <title>Reskoll</title>
 </head>
 <body>
+
     <div id="contenetar">
+
         <header>
             <h1>Reskoll</h1>
-            <a href="#">Home</a>
-            <a href="#">OM tjänsten</a>
+            <a href="#">Hem</a>
+            <a href="#">Om tjänsten</a>
         </header>
+
         <div id="body_contentar">
-            <div id="sök_boxen">
-                <h2>Resekollen</h2>
-            
-                <input type="text" id="city" placeholder="Sök efter en stad">
-                <button id="search-btn">Sök</button>
+
+            <!-- Animerad bakgrund -->
+            <div id="flight-container" aria-hidden="true">
+
+                <img id="world-map"
+                     src="../static/img/world.png"
+                     alt="">
+
+                <!-- Destinationer -->
+                <div class="point" id="stockholm"></div>
+                <div class="point" id="paris"></div>
+                <div class="point" id="new-york"></div>
+                <div class="point" id="tokyo"></div>
+
+                <!-- Flygplanet -->
+                <img id="airplane"
+                     src="../static/img/airplane.png"
+                     alt="">
+
+                <!-- Information vid destinationen -->
+                <div id="flight-info">
+                    <h3 id="flight-title"></h3>
+                    <p id="flight-text"></p>
+
+                    <img id="flight-image"
+                         alt="Bild på destinationen"
+                         hidden>
+                </div>
+
             </div>
+
+            <div id="main_box">
+                <!-- Sökbox -->
+                <div id="sök_boxen">
+                    <h2>Resekollen</h2>
+                    <p>Upptäck din nästa destination</p>
+                    <input type="text"
+                        id="city"
+                        placeholder="Sök efter en stad"
+                        aria-label="Sök efter en stad">
+                    <button id="search-btn">Sök</button>
+                </div>
+
+            <!-- Informationskort -->
             <div id="info_box">
+
                 <section id="whither">
-                    <img class="img_info" src="../static/img/Termometer och sol.png" alt="vadret_ikon">
-                    <p>vädret med 5 dagar</p>
+                    <img class="img_info"
+                         src="../static/img/Termometer och sol.png"
+                         alt="Väder">
+
+                    <p>Väderprognos</p>
                 </section>
+
                 <section id="img">
-                    <img class="img_info" src="../static/img/picture.png" alt="">
-                    <p>bilder på stad</p>
+                    <img class="img_info"
+                         src="../static/img/picture.png"
+                         alt="Stadsbilder">
+
+                    <p>Bilder på staden</p>
                 </section>
+
                 <section id="wiki_info">
-                    <img class="img_info" src="../static/img/wikipedia.png" alt="wiki_info">
-                    <p>wiki info om staden</p>
+                    <img class="img_info"
+                         src="../static/img/wikipedia.png"
+                         alt="Wikipedia">
+
+                    <p>Information om staden</p>
                 </section>
+
                 <section id="valuta">
-                    <img class="img_info" src="../static/img/Blå jordglob med guldmynt.png" alt="valuta_icon">
+                    <img class="img_info"
+                         src="../static/img/Blå jordglob med guldmynt.png"
+                         alt="Valuta">
+
+                    <p>Valutakurser</p>
                 </section>
 
             </div>
-        </div>
+
+            </div>
             
+            <button id="pause-flight">Pausa animationer</button>
+
+        </div>
+
     </div>
+
 </body>
 </html>
